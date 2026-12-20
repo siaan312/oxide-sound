@@ -10,7 +10,7 @@ A lightweight, silent Windows system tray utility written in Rust to switch defa
 - **Zero Setup:** Single standalone executable with embedded icons. Settings are stored automatically in `%APPDATA%\OxideSound\config.json`.
 
 ## Download & Install
-1. Grab `OxideSound-v1.0.0-win-x64.zip` (or `oxide-sound.exe`) from the [Releases](https://github.com/YOUR_USERNAME/oxide-sound/releases) page.
+1. Grab `OxideSound.zip` from the [Releases](https://github.com/siaan312/oxide-sound/releases) page.
 2. Extract and run `oxide-sound.exe`—it starts silently in the system tray.
    - *(Optional)* To start with Windows, press `Win + R`, type `shell:startup`, and drop a shortcut to `oxide-sound.exe` in that folder.
 3. **SmartScreen note:** Because the binary is unsigned, Windows Defender SmartScreen may show a warning on first launch. Click **More info** → **Run anyway**.
